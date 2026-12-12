@@ -1,0 +1,1 @@
+{"updated_at":"2026-12-12T12:01:58+00:00","source":"pipeline","errors":{},"data":{"all":{"finished_at":"2026-10-31T18:40:21+00:00","failed":[]},"prices":{"finished_at":"2026-12-12T06:28:23+00:00","failed":[]},"news":{"finished_at":"2026-12-12T11:51:07+00:00","failed":[]},"daily":{"finished_at":"2026-12-12T12:01:58+00:00","failed":[]}}}
